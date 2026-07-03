@@ -1,0 +1,270 @@
+question_id,option_id,option_label,weighted_share,weighted_percent,weighted_n,unweighted_n,is_missing,source_url
+2025-059_q_1,1,Extremely poorly,0.20110525599686416,20.11,201.1052559968551,210,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,2,Somewhat poorly,0.17346082345965658,17.35,173.46082345964876,180,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,3,A little poorly,0.10438731178672851,10.44,104.38731178672381,104,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,4,Neither poorly nor well,0.10045066469854705,10.05,100.45066469854252,99,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,5,A little well,0.20561828819982078,20.56,205.61828819981153,199,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,6,Somewhat well,0.12845682541944953,12.85,128.45682541944373,125,false,https://verasight-epovb.tiiny.co
+2025-059_q_1,7,Extremely well,0.08652083043893351,8.65,86.52083043892961,83,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,1,Buying green products makes me feel good about myself,0.2530094122021552,25.3,253.00941220214384,250,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,2,Buying green products is something I do because others around me do,0.061038709789160574,6.1,61.03870978915783,58,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,3,Buying green products helps me avoid feeling guilty about environmental harm,0.3049765434240103,30.5,304.9765434239966,302,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,4,Buying green products is a way for me to express my values or identity,0.21419703704253343,21.42,214.1970370425238,218,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,5,Other (please specify):,0.10496678582396374,10.5,104.96678582395901,107,false,https://verasight-epovb.tiiny.co
+2025-059_q_10,6,"I have never bought, and/or don’t intend to buy, green products",0.28050498885484143,28.05,280.5049888548288,281,false,https://verasight-epovb.tiiny.co
+2025-059_q_11,1,Buying green products makes me feel good about myself,0.23695150064514886,23.7,170.48542259753577,168,false,https://verasight-epovb.tiiny.co
+2025-059_q_11,2,Buying green products is something I do because others around me do,0.055512152935152145,5.55,39.940717094767244,39,false,https://verasight-epovb.tiiny.co
+2025-059_q_11,3,Buying green products helps me avoid feeling guilty about environmental harm,0.3450798778572094,34.51,248.2832505648317,245,false,https://verasight-epovb.tiiny.co
+2025-059_q_11,4,Buying green products is a way for me to express my values or identity,0.21841430098812278,21.84,157.14799992370436,161,false,https://verasight-epovb.tiiny.co
+2025-059_q_11,5,Other (please specify):,0.14404216757436678,14.4,103.63762096428717,106,false,https://verasight-epovb.tiiny.co
+2025-059_q_12,1,"I would be willing, but I cannot afford to pay more right now",0.436918768152,43.69,436.9187681519803,429,false,https://verasight-epovb.tiiny.co
+2025-059_q_12,2,"I would be willing, because it makes me feel good to protect the planet",0.232181651326,23.22,232.181651326,234,false,https://verasight-epovb.tiiny.co
+2025-059_q_12,3,"I would not be willing, because I do not think my actions make a real difference",0.15382895509,15.38,153.82895509,153,false,https://verasight-epovb.tiiny.co
+2025-059_q_12,4,"I would not be willing, because I don't believe climate change is an urgent problem",0.134832228946,13.48,134.832228946,141,false,https://verasight-epovb.tiiny.co
+2025-059_q_12,5,Other (please specify):,0.042238396486138904,4.22,42.238396486137006,43,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,1,The President,0.31577344798792817,31.58,315.7734479879139,309,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,2,Congress,0.30726532085325176,30.73,307.26532085323794,314,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,3,Executive Branch Appointees,0.04896937380666477,4.9,48.96937380666257,50,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,4,Federal Employees,0.06457859159582047,6.46,64.57859159581756,64,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,5,Interest Groups,0.10899852304117524,10.9,108.99852304117033,110,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,6,Government Contractors,0.12017574840714897,12.02,120.17574840714356,120,false,https://verasight-epovb.tiiny.co
+2025-059_q_13,7,The American Public,0.03423899430801076,3.42,34.23899430800922,33,false,https://verasight-epovb.tiiny.co
+2025-059_q_14,1,Democrat,0.4027337656245157,40.27,402.73376562449755,395,false,https://verasight-epovb.tiiny.co
+2025-059_q_14,2,Republican,0.4095625639138026,40.96,409.5625639137841,421,false,https://verasight-epovb.tiiny.co
+2025-059_q_14,3,Some other party,0.02334488873679696,2.33,23.34488873679591,22,false,https://verasight-epovb.tiiny.co
+2025-059_q_14,4,No party affiliation,0.16435878172488488,16.44,164.35878172487747,162,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,1,"New York City, NY",0.76875803649854,76.88,374.20595954150946,381,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,2,"San Francisco, CA",0.5139027297048263,51.39,250.15083413773291,254,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,3,"Seattle, WA",0.16834276034550152,16.83,81.9436821159975,84,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,4,"Oklahoma City, OK",0.14400471594615408,14.4,70.09672790488666,70,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,5,"Jacksonville, FL",0.3383488998078236,33.83,164.69704211364188,166,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_a,6,"Colorado Springs, CO",0.06664285769715435,6.66,32.439536664537066,33,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,1,"New York City, NY",0.7495300263428987,74.95,384.683625529532,380,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,2,"San Francisco, CA",0.49977475765242785,49.98,256.5009525501321,251,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,3,"Seattle, WA",0.17290009206798665,17.29,88.73805175708173,89,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,4,"Oklahoma City, OK",0.17717215420073482,17.72,90.93061548629137,91,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,5,"Jacksonville, FL",0.34644585415888324,34.64,177.8074827472552,175,false,https://verasight-epovb.tiiny.co
+2025-059_q_15_b,6,"Colorado Springs, CO",0.05417711557706868,5.42,27.80548945131225,26,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,1,Donald Trump,0.28089200732203207,28.09,136.72892917807087,140,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,2,Barack Obama,0.3534080502859649,35.34,172.0273379765893,175,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,3,J.D. Vance,0.0666680413918479,6.67,32.45179525331296,34,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,4,Kamala Harris,0.06546651514806187,6.55,31.866932058882977,31,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,5,Alexandria Ocasio-Cortez,0.08284263937979573,8.28,40.32505403294938,40,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,6,Bernie Sanders,0.11008498752323517,11.01,53.585727148786106,53,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_a,7,Tulsi Gabbard,0.040637758949062304,4.06,19.781115590561118,21,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,1,Donald Trump,0.5001817004877189,50.02,256.7098090865765,251,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,2,Barack Obama,0.06848898315632646,6.85,35.150813741187655,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,3,J.D. Vance,0.04050660935563963,4.05,20.789333044954326,20,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,4,Kamala Harris,0.22449311861670393,22.45,115.21730116305851,113,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,5,Alexandria Ocasio-Cortez,0.10592585004674136,10.59,54.36465331761965,57,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,6,Bernie Sanders,0.04676697631118983,4.68,24.002360639534757,23,false,https://verasight-epovb.tiiny.co
+2025-059_q_16_b,7,Tulsi Gabbard,0.013636762025679835,1.36,6.998837767870918,7,false,https://verasight-epovb.tiiny.co
+2025-059_q_17_a,1,Approve,0.26435979275083754,26.44,264.35979275082565,273,false,https://verasight-epovb.tiiny.co
+2025-059_q_17_a,2,Disapprove,0.4525360600110305,45.25,452.53606001101014,459,false,https://verasight-epovb.tiiny.co
+2025-059_q_17_a,3,Haven't heard about this,0.283104147238132,28.31,283.10414723811925,268,false,https://verasight-epovb.tiiny.co
+2025-059_q_18,1,"None, I trust elections in the United States",0.37507339425139946,37.51,375.0733942513826,384,false,https://verasight-epovb.tiiny.co
+2025-059_q_18,2,Voter fraud,0.4320516193090081,43.21,432.0516193089886,423,false,https://verasight-epovb.tiiny.co
+2025-059_q_18,3,Voter disenfranchisement,0.19287498643959258,19.29,192.8749864395839,193,false,https://verasight-epovb.tiiny.co
+2025-059_q_19,1,Yes,0.20589115939058888,20.59,205.89115939057962,208,false,https://verasight-epovb.tiiny.co
+2025-059_q_19,2,No,0.6205815025940261,62.06,620.5815025939982,621,false,https://verasight-epovb.tiiny.co
+2025-059_q_19,3,Don't know,0.1735273380153851,17.35,173.5273380153773,171,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,1,Strongly disagree,0.5874120698501436,58.74,587.4120698501172,596,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,2,Disagree,0.15599144931938255,15.6,155.99144931937553,154,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,3,Somewhat disagree,0.050137494057260514,5.01,50.13749405725826,51,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,4,Neither agree or disagree,0.11629633061141088,11.63,116.29633061140565,111,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,5,Somewhat agree,0.04874067037508097,4.87,48.74067037507878,47,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,6,Agree,0.014118581448937784,1.41,14.11858144893715,14,false,https://verasight-epovb.tiiny.co
+2025-059_q_2,7,Strongly agree,0.027303404337783752,2.73,27.303404337782524,27,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_a,1,1. Not at all confident,0.4577197874761489,45.77,222.80283800841067,230,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_a,2,2. Slightly confident,0.13583905839749139,13.58,66.12195616500061,65,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_a,3,3. Moderately confident,0.16784153060956716,16.78,81.69970007564011,79,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_a,4,4. Very confident,0.07040136126033067,7.04,34.26905175969568,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_a,5,5. Extremely confident,0.16819826225646184,16.82,81.87334523040565,85,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_b,1,1. Not at all confident,0.4848758915466604,48.49,248.85436118165816,248,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_b,2,2. Slightly confident,0.12915605399118513,12.92,66.28716310517397,63,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_b,3,3. Moderately confident,0.15144035684683582,15.14,77.72420513634681,74,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_b,4,4. Very confident,0.08891374885076342,8.89,45.63347973425453,46,false,https://verasight-epovb.tiiny.co
+2025-059_q_20_b,5,5. Extremely confident,0.1456139487645552,14.56,74.73389960336885,75,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_a,1,1. Not at all confident,0.4706923600367458,47.07,228.64150072734515,236,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_a,2,2. Slightly confident,0.13670907133584723,13.67,66.40721177379979,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_a,3,3. Moderately confident,0.20776590364521952,20.78,100.92347367972462,101,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_a,4,4. Very confident,0.06977932004772418,6.98,33.895703032443215,34,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_a,5,5. Extremely confident,0.11505334493446333,11.51,55.88781905757499,56,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_b,1,1. Not at all confident,0.5109218028357313,51.09,262.2219852030561,262,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_b,2,2. Slightly confident,0.130094624919457,13.01,66.76886878048346,65,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_b,3,3. Moderately confident,0.16713100845574896,16.71,85.77716704007199,81,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_b,4,4. Very confident,0.06149457111962129,6.15,31.56104990763549,32,false,https://verasight-epovb.tiiny.co
+2025-059_q_21_b,5,5. Extremely confident,0.13035799266944145,13.04,66.90403782955532,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_22,1,Prices decreased from the first year to the second year,0.05270629507688733,5.27,52.706295076884956,51,false,https://verasight-epovb.tiiny.co
+2025-059_q_22,2,Prices stayed the same from the first year to the second year,0.535150466604604,53.52,535.1504666045798,539,false,https://verasight-epovb.tiiny.co
+2025-059_q_22,3,Prices increased from the first year to the second year,0.41214323831850885,41.21,412.1432383184903,410,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_a,1,It is something I am unlikely to do,0.698578148389043,69.86,340.044713578938,351,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_a,2,"I would not rule it out forever, but I currently have no interest",0.13537084523320467,13.54,65.89404549858352,64,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_a,3,It is something I might undertake if the opportunity presented itself,0.1327083456716466,13.27,64.59802886407829,63,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_a,4,It is something I definitely would like to undertake in the future,0.0333426607061057,3.33,16.230103297552926,16,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_b,1,It is something I am unlikely to do,0.5700370767023762,57,292.5619009848805,295,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_b,2,"I would not rule it out forever, but I currently have no interest",0.20039590088502812,20.04,102.8498111941446,98,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_b,3,It is something I might undertake if the opportunity presented itself,0.16948916611807865,16.95,86.98745162805756,84,false,https://verasight-epovb.tiiny.co
+2025-059_q_24_b,4,It is something I definitely would like to undertake in the future,0.060077856294516986,6.01,30.83394495371969,29,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,1,Strongly Agree,0.37128263983596005,37.13,371.2826398359433,384,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,2,Mostly Agree,0.255773432169672,25.58,255.77343216966048,258,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,3,Slightly Agree,0.223462809385253,22.35,223.46280938524293,219,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,4,Slightly Disagree,0.07985611279833989,7.99,79.8561127983363,73,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,5,Mostly Disagree,0.029577429364040626,2.96,29.577429364039293,28,false,https://verasight-epovb.tiiny.co
+2025-059_q_25,6,Strongly Disagree,0.040047576446734554,4,40.04757644673275,38,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,1,Not serious at all,0.10287928977425277,10.29,102.87928977424814,104,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,2,Slightly serious,0.13603982648036397,13.6,136.03982648035785,139,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,3,Moderately serious,0.2731347835996042,27.31,273.1347835995919,268,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,4,Very serious,0.18017065426339038,18.02,180.17065426338226,180,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,5,Extremely serious,0.28130272440122184,28.13,281.30272440120916,285,false,https://verasight-epovb.tiiny.co
+2025-059_q_26,6,Prefer not to answer,0.02647272148116691,2.65,26.472721481165717,24,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_a,1,$0,0.16376868561922156,16.38,79.71717398119063,79,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_a,2,$1 million,0.24094529648138266,24.09,117.2841929269386,117,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_a,3,$3 million,0.16579277509537288,16.58,80.70243372308668,83,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_a,4,$5 million,0.3447681894475573,34.48,167.82173977553876,172,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_a,5,$6 million,0.08472505335646553,8.47,41.24135083239807,43,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_b,1,$0,0.12751301566983791,12.75,65.44390143969582,65,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_b,2,$1 million,0.20731515998941427,20.73,106.4010040546102,106,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_b,3,$3 million,0.17146500989848248,17.15,88.00152007389991,83,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_b,4,$5 million,0.3671185296592758,36.71,188.41738426072496,188,false,https://verasight-epovb.tiiny.co
+2025-059_q_27_b,5,$6 million,0.12658828478298947,12.66,64.96929893187145,64,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,1,$0,0.15462286051213242,15.46,75.26528912599585,73,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,2,$5 million,0.24663564210706956,24.66,120.05406477723054,123,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,3,$10 million,0.1536156493171817,15.36,74.7750120638084,76,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,4,$15 million,0.11047350881000007,11.05,53.77484644772488,54,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,5,$20 million,0.2604861141629064,26.05,126.79601600204498,131,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,6,$25 million,0.03487515692418013,3.49,16.976071717460776,17,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_a,7,$30 million,0.03929106816652972,3.93,19.12559110488731,20,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,1,$0,0.12999361351665262,13,66.71702638420187,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,2,$5 million,0.2417935410785512,24.18,124.09645076602759,122,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,3,$10 million,0.1299735303737125,13,66.70671905031703,65,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,4,$15 million,0.12781061544525954,12.78,65.59663949760197,64,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,5,$20 million,0.23944020381103426,23.94,122.88864016425723,122,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,6,$25 million,0.05346785121354541,5.35,27.441471497087946,28,false,https://verasight-epovb.tiiny.co
+2025-059_q_28_b,7,$30 million,0.0775206445612445,7.75,39.786161401308696,39,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_a,1,Strongly agree,0.0468685589010836,4.69,22.814062713139585,23,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_a,2,Agree,0.14619863251678666,14.62,71.16465385361155,69,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_a,3,Neither agree nor disagree,0.35354565941154054,35.35,172.0943215428519,176,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_a,4,Disagree,0.2780149596584239,27.8,135.32847763090945,139,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_a,5,Strongly disagree,0.17537218951216532,17.54,85.36537549864026,87,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_b,1,Strongly agree,0.25620953435649446,25.62,131.49521581194125,129,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_b,2,Agree,0.36010859255921374,36.01,184.8196524506424,185,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_b,3,Neither agree nor disagree,0.2946760501888266,29.47,151.23750531576567,147,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_b,4,Disagree,0.051048257216745364,5.1,26.199655748171285,26,false,https://verasight-epovb.tiiny.co
+2025-059_q_29_b,5,Strongly disagree,0.03795756567871987,3.8,19.48107943428173,19,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,1,Extremely unlikely,0.22784518884476374,22.78,227.84518884475347,237,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,2,Moderately unlikely,0.1601183417453634,16.01,160.1183417453562,163,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,3,Slightly unlikely,0.09010422707046534,9.01,90.10422707046128,88,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,4,Neither likely nor unlikely,0.17751233319849286,17.75,177.51233319848487,175,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,5,Slightly likely,0.20446636730639278,20.45,204.46636730638357,199,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,6,Moderately likely,0.07402819151828967,7.4,74.02819151828633,72,false,https://verasight-epovb.tiiny.co
+2025-059_q_3,7,Extremely likely,0.06592535031623234,6.59,65.92535031622937,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_31,1,"When influencers I follow talk about politics, I trust their opinions and consider what they have to say.",0.19266614591871456,19.27,192.6661459187059,190,false,https://verasight-epovb.tiiny.co
+2025-059_q_31,2,"When influencers I follow talk about politics, I choose to ignore it but continue following their account for the nonpol",0.3444633415252192,34.45,344.46334152520365,340,false,https://verasight-epovb.tiiny.co
+2025-059_q_31,3,"When influencers I follow talk about politics, I become upset and seriously consider unfollowing their account.",0.10079429089498376,10.08,100.79429089497923,101,false,https://verasight-epovb.tiiny.co
+2025-059_q_31,4,"When influencers I follow talk about politics, I will comment or message the account to tell them I do not want to see p",0.05435032629931241,5.44,54.35032629930996,53,false,https://verasight-epovb.tiiny.co
+2025-059_q_31,5,I do not use social media or follow people I don’t know in real life.,0.30772589536177014,30.77,307.7258953617563,316,false,https://verasight-epovb.tiiny.co
+2025-059_q_32,1,I follow at least one influencer who almost always posts about news or political or social issues.,0.23109916475575046,23.11,231.09916475574005,230,false,https://verasight-epovb.tiiny.co
+2025-059_q_32,2,I follow at least one influencer who mostly posts about nonpolitical things but occasionally talks about news or politic,0.24787002154657412,24.79,247.87002154656295,242,false,https://verasight-epovb.tiiny.co
+2025-059_q_32,3,"I follow at least one influencer, but I do not follow any influencers who talk about news or political or social issues.",0.19047292610639385,19.05,190.47292610638527,187,false,https://verasight-epovb.tiiny.co
+2025-059_q_32,4,I do not use social media or follow people that I don’t know in real life.,0.3305578875912817,33.06,330.5578875912668,341,false,https://verasight-epovb.tiiny.co
+2025-059_q_33,1,Israelis,0.2582374136935976,25.82,258.23741369358595,274,false,https://verasight-epovb.tiiny.co
+2025-059_q_33,2,Palestinians,0.18524671994859895,18.52,185.24671994859062,175,false,https://verasight-epovb.tiiny.co
+2025-059_q_33,3,Neither,0.28882901493683694,28.88,288.8290149368239,291,false,https://verasight-epovb.tiiny.co
+2025-059_q_33,4,Both,0.07896931973348663,7.9,78.96931973348308,81,false,https://verasight-epovb.tiiny.co
+2025-059_q_33,5,Don’t know,0.18871753168747996,18.87,188.71753168747145,179,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_a,1,Very likely,0.0762726460286999,7.63,37.126998793974565,39,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_a,2,Somewhat likely,0.11366920125214545,11.37,55.33040372314445,56,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_a,3,Neither likely nor unlikely,0.2030924520548713,20.31,98.85868152088639,97,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_a,4,Somewhat unlikely,0.11188711448714006,11.19,54.46294288862434,56,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_a,5,Very unlikely,0.49507858617714323,49.51,240.987864312523,246,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_b,1,Very likely,0.08712042895968329,8.71,44.71308859155289,43,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_b,2,Somewhat likely,0.10827219411331292,10.83,55.56887477712863,55,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_b,3,Neither likely nor unlikely,0.23430156473830624,23.43,120.2513204581613,117,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_b,4,Somewhat unlikely,0.08452762503417248,8.45,43.38237577245576,43,false,https://verasight-epovb.tiiny.co
+2025-059_q_34_b,5,Very unlikely,0.4857781871545251,48.58,249.31744916150376,248,false,https://verasight-epovb.tiiny.co
+2025-059_q_35_b,1,A great deal,0.15317306223748858,15.32,78.61348691055812,77,false,https://verasight-epovb.tiiny.co
+2025-059_q_35_b,2,Somewhat,0.2481427483165004,24.81,127.35507413492685,125,false,https://verasight-epovb.tiiny.co
+2025-059_q_35_b,3,A little,0.3059643257879005,30.6,157.0310220940271,153,false,https://verasight-epovb.tiiny.co
+2025-059_q_35_b,4,Not at all,0.2731900426094072,27.32,140.21017485092213,141,false,https://verasight-epovb.tiiny.co
+2025-059_q_35_b,5,A great deal,0.019529821048703308,1.95,10.023350770368152,10,false,https://verasight-epovb.tiiny.co
+2025-059_q_35a,1,A great deal,0.10600585721683678,10.6,51.600141570581144,53,false,https://verasight-epovb.tiiny.co
+2025-059_q_35a,2,Somewhat,0.21424285855160285,21.42,104.28633022735326,106,false,https://verasight-epovb.tiiny.co
+2025-059_q_35a,3,A little,0.27369698574354306,27.37,133.22663089191116,132,false,https://verasight-epovb.tiiny.co
+2025-059_q_35a,4,Not at all,0.38797450669048184,38.8,188.85314450176972,193,false,https://verasight-epovb.tiiny.co
+2025-059_q_35a,5,A great deal,0.01807979179753543,1.81,8.800644047537455,10,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_a,1,Strongly agree,0.0597074442250665,5.97,29.063607009270722,28,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_a,2,Somewhat agree,0.1193030688144435,11.93,58.07278392209737,59,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_a,3,Somewhat disagree,0.2151629786311866,21.52,104.73421421805897,102,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_a,4,Strongly disagree,0.4704695366305668,47.05,229.0089937683857,240,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_a,5,Don't know,0.1353569716987366,13.54,65.88729232133998,65,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_b,1,Strongly agree,0.07068607371118159,7.07,36.27843335688495,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_b,2,Somewhat agree,0.18219359724523546,18.22,93.50778631048574,92,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_b,3,Somewhat disagree,0.19558500834958806,19.56,100.38070186226656,99,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_b,4,Strongly disagree,0.4826179490988538,48.26,247.6955103597674,245,false,https://verasight-epovb.tiiny.co
+2025-059_q_36_b,5,Don't know,0.0689173715951411,6.89,35.37067687139768,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_37,1,Strongly agree,0.10003226455044564,10,100.03226455044114,102,false,https://verasight-epovb.tiiny.co
+2025-059_q_37,2,Somewhat agree,0.1370406632938305,13.7,137.04066329382434,139,false,https://verasight-epovb.tiiny.co
+2025-059_q_37,3,"Neither agree, nor disagree",0.35272832264351817,35.27,352.7283226435023,355,false,https://verasight-epovb.tiiny.co
+2025-059_q_37,4,Somewhat disagree,0.3476526404497266,34.77,347.65264044971093,341,false,https://verasight-epovb.tiiny.co
+2025-059_q_37,5,Strongly agree,0.06254610906247914,6.25,62.54610906247632,63,false,https://verasight-epovb.tiiny.co
+2025-059_q_38,1,Not at all guilty,0.34055142871097244,34.06,340.5514287109571,349,false,https://verasight-epovb.tiiny.co
+2025-059_q_38,2,A little bit guilty,0.28202076992342345,28.2,282.02076992341074,282,false,https://verasight-epovb.tiiny.co
+2025-059_q_38,3,Moderately guilty,0.2613636703938895,26.14,261.3636703938778,256,false,https://verasight-epovb.tiiny.co
+2025-059_q_38,4,Very guilty,0.0758084695499822,7.58,75.8084695499788,74,false,https://verasight-epovb.tiiny.co
+2025-059_q_38,5,Extremely guilty,0.040255661421732425,4.03,40.255661421730615,39,false,https://verasight-epovb.tiiny.co
+2025-059_q_39,1,Not at all guilty,0.3473681798742339,34.74,347.36817987421824,359,false,https://verasight-epovb.tiiny.co
+2025-059_q_39,2,A little bit guilty,0.29364594417998174,29.36,293.6459441799685,292,false,https://verasight-epovb.tiiny.co
+2025-059_q_39,3,Moderately guilty,0.24309855775416755,24.31,243.09855775415662,235,false,https://verasight-epovb.tiiny.co
+2025-059_q_39,4,Very guilty,0.07521581646752405,7.52,75.21581646752067,75,false,https://verasight-epovb.tiiny.co
+2025-059_q_39,5,Extremely guilty,0.040671501724092826,4.07,40.671501724090994,39,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,1,Strongly oppose,0.28519475863659954,28.52,285.1947586365867,295,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,2,Oppose,0.1604847851486931,16.05,160.4847851486859,160,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,3,Slightly oppose,0.06756427200932184,6.76,67.5642720093188,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,4,Neither support nor oppose,0.23999616546952815,24,239.99616546951734,236,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,5,Slightly support,0.1156576794539886,11.57,115.65767945398339,112,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,6,Support,0.06391184453752097,6.39,63.91184453751809,64,false,https://verasight-epovb.tiiny.co
+2025-059_q_4,7,Strongly support,0.0671904947443479,6.72,67.19049474434487,67,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,1,0–19 degrees – Very unfavorable,0.4245333739457364,42.45,206.64879066283484,211,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,2,20–39 degrees – Unfavorable,0.05787557647070105,5.79,28.171914437317007,28,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,3,40–49 degrees – Somewhat unfavorable,0.05445319410550009,5.45,26.506012012776438,27,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,4,50 degrees – Neutral,0.13380108114536918,13.38,65.12993631356898,62,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,5,51–60 degrees – Somewhat favorable,0.07367116012200114,7.37,35.86068158656834,36,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,6,61–80 degrees – Favorable,0.10300785790933835,10.3,50.140814767733,51,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_a,7,81–100 degrees – Very favorable,0.1526577563013537,15.27,74.30874145835412,79,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,1,0–19 degrees – Very unfavorable,0.42163884399980267,42.16,216.39901468032969,214,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,2,20–39 degrees – Unfavorable,0.05833724568095154,5.83,29.94060595737745,29,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,3,40–49 degrees – Somewhat unfavorable,0.054993988846566734,5.5,28.224735858880337,27,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,4,50 degrees – Neutral,0.13628221086573625,13.63,69.944542751417,66,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,5,51–60 degrees – Somewhat favorable,0.06841923737056464,6.84,35.11501789473815,34,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,6,61–80 degrees – Favorable,0.09957722378395888,9.96,51.10632812441132,53,false,https://verasight-epovb.tiiny.co
+2025-059_q_40_b,7,81–100 degrees – Very favorable,0.16075124945241928,16.08,82.50286349364838,83,false,https://verasight-epovb.tiiny.co
+2025-059_q_5,1,"We should focus first on keeping the country safe—even if that means we might have to limit some democratic freedoms,",0.47921219069435667,47.92,479.2121906943351,478,false,https://verasight-epovb.tiiny.co
+2025-059_q_5,2,We should focus first on protecting our democratic rights—even if that means we might be less able to prevent crime or,0.5207878093056434,52.08,520.7878093056199,522,false,https://verasight-epovb.tiiny.co
+2025-059_q_6,1,Never (0 times per year),0.24836152384438775,24.84,248.36152384437656,244,false,https://verasight-epovb.tiiny.co
+2025-059_q_6,2,Rarely (1-2 times per year),0.3881667129434645,38.82,388.166712943447,385,false,https://verasight-epovb.tiiny.co
+2025-059_q_6,3,Sometimes (3-4 times per year),0.23707636906733992,23.71,237.07636906732924,242,false,https://verasight-epovb.tiiny.co
+2025-059_q_6,4,Often (5 times or more per year),0.126395394144808,12.64,126.3953941448023,129,false,https://verasight-epovb.tiiny.co
+2025-059_q_7,1,The next 10 years will be better,0.4050028211454503,40.5,405.00282114543205,398,false,https://verasight-epovb.tiiny.co
+2025-059_q_7,2,The next 10 years will be worse,0.2765648312362759,27.66,276.56483123626344,281,false,https://verasight-epovb.tiiny.co
+2025-059_q_7,3,The next 10 years will be about the same,0.3184323476182739,31.84,318.43234761825954,321,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_a,1,"Yes, Israel is a racist or apartheid state.",0.2644194609460973,26.44,128.71063898786434,128,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_a,2,"No, Israel is not a racist or apartheid state.",0.4283552042024264,42.84,208.50913109572755,217,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_a,3,Don’t know,0.30722533485147624,30.72,149.54712115556083,149,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_b,1,"Yes, Israel is a racist or apartheid state.",0.3057851276458473,30.58,156.93905167449697,150,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_b,2,"No, Israel is not a racist or apartheid state.",0.29239284053395864,29.24,150.06568652664512,156,false,https://verasight-epovb.tiiny.co
+2025-059_q_8_b,3,Don’t know,0.40182203182019405,40.18,206.22837055966022,200,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,1,Strongly oppose,0.26880871802624184,26.88,130.84718401161575,138,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,2,Oppose,0.15999752934616934,16,77.88149996577997,80,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,3,Slightly oppose,0.09266339388950072,9.27,45.10547217526137,46,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,4,Neither support nor oppose,0.2574874321922818,25.75,125.33635690138915,123,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,5,Slightly support,0.07345366601330308,7.35,35.754812655414554,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,6,Support,0.07396758978935666,7.4,36.00497373421804,37,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_a,7,Strongly support,0.07362167074314646,7.36,35.836591795473886,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,1,Strongly oppose,0.40092649575387085,40.09,205.76875180033375,206,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,2,Oppose,0.17623202129173515,17.62,90.44810815075714,93,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,3,Slightly oppose,0.0729171280172303,7.29,37.423484294192505,35,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,4,Neither support nor oppose,0.23313353277142138,23.31,119.65184778066498,115,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,5,Slightly support,0.05546793395442155,5.55,28.467980179966638,27,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,6,Support,0.03142331138171843,3.14,16.127483787998052,15,false,https://verasight-epovb.tiiny.co
+2025-059_q_9_b,7,Strongly support,0.029899576829602408,2.99,15.345452766889299,15,false,https://verasight-epovb.tiiny.co

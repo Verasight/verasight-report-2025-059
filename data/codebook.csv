@@ -1,0 +1,270 @@
+question_id,option_id,option_label,is_missing
+2025-059_q_1,1,Extremely poorly,false
+2025-059_q_1,2,Somewhat poorly,false
+2025-059_q_1,3,A little poorly,false
+2025-059_q_1,4,Neither poorly nor well,false
+2025-059_q_1,5,A little well,false
+2025-059_q_1,6,Somewhat well,false
+2025-059_q_1,7,Extremely well,false
+2025-059_q_10,1,Buying green products makes me feel good about myself,false
+2025-059_q_10,2,Buying green products is something I do because others around me do,false
+2025-059_q_10,3,Buying green products helps me avoid feeling guilty about environmental harm,false
+2025-059_q_10,4,Buying green products is a way for me to express my values or identity,false
+2025-059_q_10,5,Other (please specify):,false
+2025-059_q_10,6,"I have never bought, and/or don’t intend to buy, green products",false
+2025-059_q_11,1,Buying green products makes me feel good about myself,false
+2025-059_q_11,2,Buying green products is something I do because others around me do,false
+2025-059_q_11,3,Buying green products helps me avoid feeling guilty about environmental harm,false
+2025-059_q_11,4,Buying green products is a way for me to express my values or identity,false
+2025-059_q_11,5,Other (please specify):,false
+2025-059_q_12,1,"I would be willing, but I cannot afford to pay more right now",false
+2025-059_q_12,2,"I would be willing, because it makes me feel good to protect the planet",false
+2025-059_q_12,3,"I would not be willing, because I do not think my actions make a real difference",false
+2025-059_q_12,4,"I would not be willing, because I don't believe climate change is an urgent problem",false
+2025-059_q_12,5,Other (please specify):,false
+2025-059_q_13,1,The President,false
+2025-059_q_13,2,Congress,false
+2025-059_q_13,3,Executive Branch Appointees,false
+2025-059_q_13,4,Federal Employees,false
+2025-059_q_13,5,Interest Groups,false
+2025-059_q_13,6,Government Contractors,false
+2025-059_q_13,7,The American Public,false
+2025-059_q_14,1,Democrat,false
+2025-059_q_14,2,Republican,false
+2025-059_q_14,3,Some other party,false
+2025-059_q_14,4,No party affiliation,false
+2025-059_q_15_a,1,"New York City, NY",false
+2025-059_q_15_a,2,"San Francisco, CA",false
+2025-059_q_15_a,3,"Seattle, WA",false
+2025-059_q_15_a,4,"Oklahoma City, OK",false
+2025-059_q_15_a,5,"Jacksonville, FL",false
+2025-059_q_15_a,6,"Colorado Springs, CO",false
+2025-059_q_15_b,1,"New York City, NY",false
+2025-059_q_15_b,2,"San Francisco, CA",false
+2025-059_q_15_b,3,"Seattle, WA",false
+2025-059_q_15_b,4,"Oklahoma City, OK",false
+2025-059_q_15_b,5,"Jacksonville, FL",false
+2025-059_q_15_b,6,"Colorado Springs, CO",false
+2025-059_q_16_a,1,Donald Trump,false
+2025-059_q_16_a,2,Barack Obama,false
+2025-059_q_16_a,3,J.D. Vance,false
+2025-059_q_16_a,4,Kamala Harris,false
+2025-059_q_16_a,5,Alexandria Ocasio-Cortez,false
+2025-059_q_16_a,6,Bernie Sanders,false
+2025-059_q_16_a,7,Tulsi Gabbard,false
+2025-059_q_16_b,1,Donald Trump,false
+2025-059_q_16_b,2,Barack Obama,false
+2025-059_q_16_b,3,J.D. Vance,false
+2025-059_q_16_b,4,Kamala Harris,false
+2025-059_q_16_b,5,Alexandria Ocasio-Cortez,false
+2025-059_q_16_b,6,Bernie Sanders,false
+2025-059_q_16_b,7,Tulsi Gabbard,false
+2025-059_q_17_a,1,Approve,false
+2025-059_q_17_a,2,Disapprove,false
+2025-059_q_17_a,3,Haven't heard about this,false
+2025-059_q_18,1,"None, I trust elections in the United States",false
+2025-059_q_18,2,Voter fraud,false
+2025-059_q_18,3,Voter disenfranchisement,false
+2025-059_q_19,1,Yes,false
+2025-059_q_19,2,No,false
+2025-059_q_19,3,Don't know,false
+2025-059_q_2,1,Strongly disagree,false
+2025-059_q_2,2,Disagree,false
+2025-059_q_2,3,Somewhat disagree,false
+2025-059_q_2,4,Neither agree or disagree,false
+2025-059_q_2,5,Somewhat agree,false
+2025-059_q_2,6,Agree,false
+2025-059_q_2,7,Strongly agree,false
+2025-059_q_20_a,1,1. Not at all confident,false
+2025-059_q_20_a,2,2. Slightly confident,false
+2025-059_q_20_a,3,3. Moderately confident,false
+2025-059_q_20_a,4,4. Very confident,false
+2025-059_q_20_a,5,5. Extremely confident,false
+2025-059_q_20_b,1,1. Not at all confident,false
+2025-059_q_20_b,2,2. Slightly confident,false
+2025-059_q_20_b,3,3. Moderately confident,false
+2025-059_q_20_b,4,4. Very confident,false
+2025-059_q_20_b,5,5. Extremely confident,false
+2025-059_q_21_a,1,1. Not at all confident,false
+2025-059_q_21_a,2,2. Slightly confident,false
+2025-059_q_21_a,3,3. Moderately confident,false
+2025-059_q_21_a,4,4. Very confident,false
+2025-059_q_21_a,5,5. Extremely confident,false
+2025-059_q_21_b,1,1. Not at all confident,false
+2025-059_q_21_b,2,2. Slightly confident,false
+2025-059_q_21_b,3,3. Moderately confident,false
+2025-059_q_21_b,4,4. Very confident,false
+2025-059_q_21_b,5,5. Extremely confident,false
+2025-059_q_22,1,Prices decreased from the first year to the second year,false
+2025-059_q_22,2,Prices stayed the same from the first year to the second year,false
+2025-059_q_22,3,Prices increased from the first year to the second year,false
+2025-059_q_24_a,1,It is something I am unlikely to do,false
+2025-059_q_24_a,2,"I would not rule it out forever, but I currently have no interest",false
+2025-059_q_24_a,3,It is something I might undertake if the opportunity presented itself,false
+2025-059_q_24_a,4,It is something I definitely would like to undertake in the future,false
+2025-059_q_24_b,1,It is something I am unlikely to do,false
+2025-059_q_24_b,2,"I would not rule it out forever, but I currently have no interest",false
+2025-059_q_24_b,3,It is something I might undertake if the opportunity presented itself,false
+2025-059_q_24_b,4,It is something I definitely would like to undertake in the future,false
+2025-059_q_25,1,Strongly Agree,false
+2025-059_q_25,2,Mostly Agree,false
+2025-059_q_25,3,Slightly Agree,false
+2025-059_q_25,4,Slightly Disagree,false
+2025-059_q_25,5,Mostly Disagree,false
+2025-059_q_25,6,Strongly Disagree,false
+2025-059_q_26,1,Not serious at all,false
+2025-059_q_26,2,Slightly serious,false
+2025-059_q_26,3,Moderately serious,false
+2025-059_q_26,4,Very serious,false
+2025-059_q_26,5,Extremely serious,false
+2025-059_q_26,6,Prefer not to answer,false
+2025-059_q_27_a,1,$0,false
+2025-059_q_27_a,2,$1 million,false
+2025-059_q_27_a,3,$3 million,false
+2025-059_q_27_a,4,$5 million,false
+2025-059_q_27_a,5,$6 million,false
+2025-059_q_27_b,1,$0,false
+2025-059_q_27_b,2,$1 million,false
+2025-059_q_27_b,3,$3 million,false
+2025-059_q_27_b,4,$5 million,false
+2025-059_q_27_b,5,$6 million,false
+2025-059_q_28_a,1,$0,false
+2025-059_q_28_a,2,$5 million,false
+2025-059_q_28_a,3,$10 million,false
+2025-059_q_28_a,4,$15 million,false
+2025-059_q_28_a,5,$20 million,false
+2025-059_q_28_a,6,$25 million,false
+2025-059_q_28_a,7,$30 million,false
+2025-059_q_28_b,1,$0,false
+2025-059_q_28_b,2,$5 million,false
+2025-059_q_28_b,3,$10 million,false
+2025-059_q_28_b,4,$15 million,false
+2025-059_q_28_b,5,$20 million,false
+2025-059_q_28_b,6,$25 million,false
+2025-059_q_28_b,7,$30 million,false
+2025-059_q_29_a,1,Strongly agree,false
+2025-059_q_29_a,2,Agree,false
+2025-059_q_29_a,3,Neither agree nor disagree,false
+2025-059_q_29_a,4,Disagree,false
+2025-059_q_29_a,5,Strongly disagree,false
+2025-059_q_29_b,1,Strongly agree,false
+2025-059_q_29_b,2,Agree,false
+2025-059_q_29_b,3,Neither agree nor disagree,false
+2025-059_q_29_b,4,Disagree,false
+2025-059_q_29_b,5,Strongly disagree,false
+2025-059_q_3,1,Extremely unlikely,false
+2025-059_q_3,2,Moderately unlikely,false
+2025-059_q_3,3,Slightly unlikely,false
+2025-059_q_3,4,Neither likely nor unlikely,false
+2025-059_q_3,5,Slightly likely,false
+2025-059_q_3,6,Moderately likely,false
+2025-059_q_3,7,Extremely likely,false
+2025-059_q_31,1,"When influencers I follow talk about politics, I trust their opinions and consider what they have to say.",false
+2025-059_q_31,2,"When influencers I follow talk about politics, I choose to ignore it but continue following their account for the nonpol",false
+2025-059_q_31,3,"When influencers I follow talk about politics, I become upset and seriously consider unfollowing their account.",false
+2025-059_q_31,4,"When influencers I follow talk about politics, I will comment or message the account to tell them I do not want to see p",false
+2025-059_q_31,5,I do not use social media or follow people I don’t know in real life.,false
+2025-059_q_32,1,I follow at least one influencer who almost always posts about news or political or social issues.,false
+2025-059_q_32,2,I follow at least one influencer who mostly posts about nonpolitical things but occasionally talks about news or politic,false
+2025-059_q_32,3,"I follow at least one influencer, but I do not follow any influencers who talk about news or political or social issues.",false
+2025-059_q_32,4,I do not use social media or follow people that I don’t know in real life.,false
+2025-059_q_33,1,Israelis,false
+2025-059_q_33,2,Palestinians,false
+2025-059_q_33,3,Neither,false
+2025-059_q_33,4,Both,false
+2025-059_q_33,5,Don’t know,false
+2025-059_q_34_a,1,Very likely,false
+2025-059_q_34_a,2,Somewhat likely,false
+2025-059_q_34_a,3,Neither likely nor unlikely,false
+2025-059_q_34_a,4,Somewhat unlikely,false
+2025-059_q_34_a,5,Very unlikely,false
+2025-059_q_34_b,1,Very likely,false
+2025-059_q_34_b,2,Somewhat likely,false
+2025-059_q_34_b,3,Neither likely nor unlikely,false
+2025-059_q_34_b,4,Somewhat unlikely,false
+2025-059_q_34_b,5,Very unlikely,false
+2025-059_q_35_b,1,A great deal,false
+2025-059_q_35_b,2,Somewhat,false
+2025-059_q_35_b,3,A little,false
+2025-059_q_35_b,4,Not at all,false
+2025-059_q_35_b,5,A great deal,false
+2025-059_q_35a,1,A great deal,false
+2025-059_q_35a,2,Somewhat,false
+2025-059_q_35a,3,A little,false
+2025-059_q_35a,4,Not at all,false
+2025-059_q_35a,5,A great deal,false
+2025-059_q_36_a,1,Strongly agree,false
+2025-059_q_36_a,2,Somewhat agree,false
+2025-059_q_36_a,3,Somewhat disagree,false
+2025-059_q_36_a,4,Strongly disagree,false
+2025-059_q_36_a,5,Don't know,false
+2025-059_q_36_b,1,Strongly agree,false
+2025-059_q_36_b,2,Somewhat agree,false
+2025-059_q_36_b,3,Somewhat disagree,false
+2025-059_q_36_b,4,Strongly disagree,false
+2025-059_q_36_b,5,Don't know,false
+2025-059_q_37,1,Strongly agree,false
+2025-059_q_37,2,Somewhat agree,false
+2025-059_q_37,3,"Neither agree, nor disagree",false
+2025-059_q_37,4,Somewhat disagree,false
+2025-059_q_37,5,Strongly agree,false
+2025-059_q_38,1,Not at all guilty,false
+2025-059_q_38,2,A little bit guilty,false
+2025-059_q_38,3,Moderately guilty,false
+2025-059_q_38,4,Very guilty,false
+2025-059_q_38,5,Extremely guilty,false
+2025-059_q_39,1,Not at all guilty,false
+2025-059_q_39,2,A little bit guilty,false
+2025-059_q_39,3,Moderately guilty,false
+2025-059_q_39,4,Very guilty,false
+2025-059_q_39,5,Extremely guilty,false
+2025-059_q_4,1,Strongly oppose,false
+2025-059_q_4,2,Oppose,false
+2025-059_q_4,3,Slightly oppose,false
+2025-059_q_4,4,Neither support nor oppose,false
+2025-059_q_4,5,Slightly support,false
+2025-059_q_4,6,Support,false
+2025-059_q_4,7,Strongly support,false
+2025-059_q_40_a,1,0–19 degrees – Very unfavorable,false
+2025-059_q_40_a,2,20–39 degrees – Unfavorable,false
+2025-059_q_40_a,3,40–49 degrees – Somewhat unfavorable,false
+2025-059_q_40_a,4,50 degrees – Neutral,false
+2025-059_q_40_a,5,51–60 degrees – Somewhat favorable,false
+2025-059_q_40_a,6,61–80 degrees – Favorable,false
+2025-059_q_40_a,7,81–100 degrees – Very favorable,false
+2025-059_q_40_b,1,0–19 degrees – Very unfavorable,false
+2025-059_q_40_b,2,20–39 degrees – Unfavorable,false
+2025-059_q_40_b,3,40–49 degrees – Somewhat unfavorable,false
+2025-059_q_40_b,4,50 degrees – Neutral,false
+2025-059_q_40_b,5,51–60 degrees – Somewhat favorable,false
+2025-059_q_40_b,6,61–80 degrees – Favorable,false
+2025-059_q_40_b,7,81–100 degrees – Very favorable,false
+2025-059_q_5,1,"We should focus first on keeping the country safe—even if that means we might have to limit some democratic freedoms,",false
+2025-059_q_5,2,We should focus first on protecting our democratic rights—even if that means we might be less able to prevent crime or,false
+2025-059_q_6,1,Never (0 times per year),false
+2025-059_q_6,2,Rarely (1-2 times per year),false
+2025-059_q_6,3,Sometimes (3-4 times per year),false
+2025-059_q_6,4,Often (5 times or more per year),false
+2025-059_q_7,1,The next 10 years will be better,false
+2025-059_q_7,2,The next 10 years will be worse,false
+2025-059_q_7,3,The next 10 years will be about the same,false
+2025-059_q_8_a,1,"Yes, Israel is a racist or apartheid state.",false
+2025-059_q_8_a,2,"No, Israel is not a racist or apartheid state.",false
+2025-059_q_8_a,3,Don’t know,false
+2025-059_q_8_b,1,"Yes, Israel is a racist or apartheid state.",false
+2025-059_q_8_b,2,"No, Israel is not a racist or apartheid state.",false
+2025-059_q_8_b,3,Don’t know,false
+2025-059_q_9_a,1,Strongly oppose,false
+2025-059_q_9_a,2,Oppose,false
+2025-059_q_9_a,3,Slightly oppose,false
+2025-059_q_9_a,4,Neither support nor oppose,false
+2025-059_q_9_a,5,Slightly support,false
+2025-059_q_9_a,6,Support,false
+2025-059_q_9_a,7,Strongly support,false
+2025-059_q_9_b,1,Strongly oppose,false
+2025-059_q_9_b,2,Oppose,false
+2025-059_q_9_b,3,Slightly oppose,false
+2025-059_q_9_b,4,Neither support nor oppose,false
+2025-059_q_9_b,5,Slightly support,false
+2025-059_q_9_b,6,Support,false
+2025-059_q_9_b,7,Strongly support,false
